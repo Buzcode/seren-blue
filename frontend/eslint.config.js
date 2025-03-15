@@ -36,4 +36,4 @@ export default [
       "no-unused-vars": ["warn", { "varsIgnorePattern": "React" }],
     },
   },
-]
+];
